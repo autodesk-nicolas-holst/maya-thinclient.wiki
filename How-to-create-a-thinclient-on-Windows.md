@@ -13,13 +13,18 @@ In order to be able to run this one the other machine we need to tell the applic
 
 C:\Program Files\Common Files\Autodesk Shared\AdlM\:
 `ADLM_COMMON_BIN_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
+
 `ADLM_COMMON_LIB_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
+
 `ADLM_COMMON_LOCALIZED_DATA_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
 
 C:\ProgramData\Autodesk\Adlm\:
 `ADLM_ERROR_TABLE_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
+
 `ADLM_PIT_FILE_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
+
 `ADLM_CASCADE_FILE_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
+
 `ADLM_APPLICATION_ERROR_LOG_FILE D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
 
 C:\Program Files\Common Files\Autodesk Shared\CLM\ (and its subfolders):
@@ -32,8 +37,11 @@ C:\Program Files\Common Files\Autodesk Shared\CLM\ (and its subfolders):
 
 Then to run you create a batch file with the following content:
 `set BASEFOLDER=D:\d\thin_client\c_programfiles_autodesk\mayapr91`
+
 `set AUTODESK_ADLM_THINCLIENT_ENV=D:\d\thin_client\mayapr91.xml`
+
 `set ADSKFLEX_LICENSE_SERVER=2080@10.146.127.58`
+
 `"%BASEFOLDER%\bin\maya.exe" `
 
 The idea was to use the BASEFOLDER everywhere in the thinclient.xml file so that you can use a standard file which is the same across all releases. Check the linux Maya flavour for more details.
