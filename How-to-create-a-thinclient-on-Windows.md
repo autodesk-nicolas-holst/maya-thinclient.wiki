@@ -12,6 +12,7 @@ Once it's been installed you copy across a number of folders either to a network
 In order to be able to run this one the other machine we need to tell the application where to look for the licensing related files, you do this by editing the thinclient.xml file, the main paths are:
 
 C:\Program Files\Common Files\Autodesk Shared\AdlM\:
+
 `ADLM_COMMON_BIN_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
 
 `ADLM_COMMON_LIB_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
@@ -19,6 +20,7 @@ C:\Program Files\Common Files\Autodesk Shared\AdlM\:
 `ADLM_COMMON_LOCALIZED_DATA_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\AdlM\R14`
 
 C:\ProgramData\Autodesk\Adlm\:
+
 `ADLM_ERROR_TABLE_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
 
 `ADLM_PIT_FILE_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
@@ -28,6 +30,7 @@ C:\ProgramData\Autodesk\Adlm\:
 `ADLM_APPLICATION_ERROR_LOG_FILE D:\d\thin_client\c_programdata_autodesk\mayapr91\AdlM`
 
 C:\Program Files\Common Files\Autodesk Shared\CLM\ (and its subfolders):
+
 `CLM_COMMON_BIN_LOCATION D:\d\thin_client\c_programfiles_commonfiles\mayapr91\CLM\V5\MSVC14`
 
 `CLM_COMMON_DATA_LOCATION D:\d\thin_client\c_programdata_autodesk\mayapr91\CLM\V5`
@@ -36,6 +39,7 @@ C:\Program Files\Common Files\Autodesk Shared\CLM\ (and its subfolders):
 
 
 Then to run you create a batch file with the following content:
+
 `set BASEFOLDER=D:\d\thin_client\c_programfiles_autodesk\mayapr91`
 
 `set AUTODESK_ADLM_THINCLIENT_ENV=D:\d\thin_client\mayapr91.xml`
